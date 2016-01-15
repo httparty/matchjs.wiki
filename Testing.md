@@ -7,6 +7,7 @@
 
 [Karma](https://karma-runner.github.io/0.13/index.html)
 
+- Use Case: small tests for the logic of your Angular controllers, directives, and services should be run using Karma. 
 - Test Runner that runs your unit tests in the browser
 - Recommended by the Angular team
 
@@ -19,6 +20,7 @@
 
 [Protractor](https://angular.github.io/protractor/#/)
 
+- Use Case: big tests in which you have a running instance of your entire application should be run using Protractor. Protractor is intended to run tests from a user's point of view.
 - Simulates user interactions
 - Angular focused testing framework
 - Recommended by Angular team
