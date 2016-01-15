@@ -7,14 +7,15 @@
 
 [Karma](https://karma-runner.github.io/0.13/index.html)
 
-- Use Case: small tests for the logic of your Angular controllers, directives, and services should be run using Karma. 
+- Use Case: unit tests for the logic of your Angular controllers, directives, and services should be run using Karma. 
 - Test Runner that runs your unit tests in the browser
 - Recommended by the Angular team
 
 ### Integration Testing
 
 [Frisby.js](http://frisbyjs.com/)
-- API testing framework based on Jasmine
+- Use case: testing REST APIs exposed with Express.
+- API testing framework based on Jasmine.
 
 ###End to End Testing
 
