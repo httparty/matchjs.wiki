@@ -30,7 +30,7 @@ General Workflow
 ### Writing and Committing Features
 
 ```
-$ git checkout -b feat-branch origin/development
+$ git checkout -b feat-branch upstream/development
 Branch development set up to track remote branch development from origin.
 Switched to a new branch 'feat-branch'
 $ git branch -a
