@@ -1,6 +1,4 @@
 
-
-## Git workflow
 ###Make a fork
 	Create a fork from the main repo to your github profile.
 	Clone the repo to your machine from your fork. 
