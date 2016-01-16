@@ -64,6 +64,17 @@ $ git push origin feat-branch
 1. Use `git status` to verify that you've staged all files you wanted to change.
 1. `git commit` to add changes.
 
+### Managing Merge Conflicts w/ Rebase
+
+1. Commit your changes to your local branch
+2. Rebase from upstream: `$ git pull --rebase upstream development`
+3. Run git status to see what files have merge conflicts
+4. Handle merge conflicts within those files
+5. For each file you resolve the conflicts for: `$ git add [filename]`
+6. Continue the rebase: `$ git rebase --continue`
+7. Push to your branch on your fork: `$ git push origin [branch name]`
+
+
 ### Resources
 
 - Interactive Tutorial covering a walk through of forks and pull requests: http://jlord.us/git-it/
