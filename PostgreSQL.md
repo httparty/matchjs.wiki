@@ -19,3 +19,11 @@ Checking which port you're on:
 
 - Heroku Postgres addon (uses Amazon RDS)
 - Use Amazon RDS directly
+
+#### Heroku
+
+- https://devcenter.heroku.com/articles/heroku-postgresql
+
+#### Amazon RDS for Postgres
+
+- https://aws.amazon.com/rds/postgresql/
