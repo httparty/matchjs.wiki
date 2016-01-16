@@ -1,4 +1,5 @@
 - Installing on Mac: http://postgresapp.com/
+- Postgres basics by example: http://blog.trackets.com/2013/08/19/postgresql-basics-by-example.html
 
 Connecting to a database:
 
