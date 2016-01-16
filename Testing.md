@@ -26,4 +26,8 @@
 - Angular focused testing framework
 - Recommended by Angular team
 
+### Test Coverage
+
+[Istanbul](https://github.com/gotwarlost/istanbul)
+
 
