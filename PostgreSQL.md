@@ -2,6 +2,8 @@
 - Postgres basics by example: http://blog.trackets.com/2013/08/19/postgresql-basics-by-example.html
 - Node Postgres client: https://github.com/brianc/node-postgres
 
+####Locally
+
 Connecting to a database:
 
 - `$ psql postgres     # the default database`
@@ -12,3 +14,8 @@ Connecting to a database:
 Checking which port you're on:
 
 - `select * from pg_settings where name = 'port';`
+
+#### Options for Development/Production
+
+- Heroku Postgres addon (uses Amazon RDS)
+- Use Amazon RDS directly
