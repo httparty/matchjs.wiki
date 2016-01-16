@@ -30,4 +30,6 @@
 
 [Istanbul](https://github.com/gotwarlost/istanbul)
 
+- Transparent coverage of Node unit tests.
+
 
