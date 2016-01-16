@@ -1,5 +1,6 @@
 - Installing on Mac: http://postgresapp.com/
 - Postgres basics by example: http://blog.trackets.com/2013/08/19/postgresql-basics-by-example.html
+- Node Postgres client: https://github.com/brianc/node-postgres
 
 Connecting to a database:
 
