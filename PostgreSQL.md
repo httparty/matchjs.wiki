@@ -23,6 +23,7 @@ Checking which port you're on:
 #### Heroku
 
 - https://devcenter.heroku.com/articles/heroku-postgresql
+- Connecting to db remotely: `heroku pg:psql`
 
 #### Amazon RDS for Postgres
 
