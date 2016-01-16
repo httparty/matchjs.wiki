@@ -6,3 +6,4 @@
 - Server: Express
 - Hosting: Heroku
 - DB: Amazon RDS for PostgreSQL
+- Testing: Mocha/Chai, Protractor
