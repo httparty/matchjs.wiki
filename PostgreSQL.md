@@ -28,5 +28,4 @@ Checking which port you're on:
 #### Amazon RDS for Postgres
 
 - Setup: http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SettingUp.html
-
-- https://aws.amazon.com/rds/postgresql/
+- Connecting locally: `psql --host=postgres-match-dev.co6f9ijf2gka.us-west-2.rds.amazonaws.com --port=5432 --username=psoshnin --password --dbname=matchjs`
