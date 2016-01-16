@@ -10,6 +10,7 @@ Connecting to a database:
 - `$ psql database_name`
 - `postgres=# \c database_name`
 - Quit: `\q`
+- Describe table schema: `\d "Messages";`
 
 Checking which port you're on:
 
