@@ -8,3 +8,7 @@ Connecting to a database:
 - `$ psql database_name`
 
 - Quit: `\q`
+
+Checking which port you're on:
+
+- `select * from pg_settings where name = 'port';`
