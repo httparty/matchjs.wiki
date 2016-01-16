@@ -6,6 +6,7 @@ Connecting to a database:
 
 - `$ psql postgres     # the default database`
 - `$ psql database_name`
+- `postgres=# \c database_name`
 
 - Quit: `\q`
 
