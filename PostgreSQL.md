@@ -26,4 +26,6 @@ Checking which port you're on:
 
 #### Amazon RDS for Postgres
 
+- Setup: http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_SettingUp.html
+
 - https://aws.amazon.com/rds/postgresql/
