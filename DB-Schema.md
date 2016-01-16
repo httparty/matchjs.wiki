@@ -1,1 +1,1 @@
-SQL Designer: http://ondras.zarovi.cz/sql/demo/
+- [SQL Designer](http://ondras.zarovi.cz/sql/demo/)
