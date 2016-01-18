@@ -3,9 +3,8 @@
 - Mocha: test framework
 - Chai: assertion library
 - Karma: test runner
-
-- Server: Mocha + Chai
-- Client: Mocha + Chai + Karma
+- **Server**: Mocha + Chai
+- **Client**: Mocha + Chai + Karma
 
 ### Integration Testing
 
