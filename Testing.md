@@ -32,6 +32,10 @@ You will need Chrome and [Java JDK](http://www.oracle.com/technetwork/java/javas
 - `webdriver-manager start`
 - Leave the webdriver server running. Open another tab and run `gulp e2e`
 
+#### Using Protractor with Travis: work in progress
+
+- http://dev.topheman.com/setup-travis-ci-saucelabs-for-protractor/
+
 ### Test Coverage
 
 [Istanbul](https://github.com/gotwarlost/istanbul)
