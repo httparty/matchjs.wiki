@@ -2,8 +2,10 @@
 
 ### Overview of Tech Stack
 
-- Client: Angular
+- Client: AngularJS
 - Server: Express
 - Hosting: Heroku
-- DB: Amazon RDS for PostgreSQL
-- Testing: Mocha/Chai, Protractor
+- Database: Amazon RDS for PostgreSQL + Sequelize ORM
+- Unit Tests: Mocha + Chai + Sinon
+- End to End Tests: Protractor + Saucelabs
+- Continuous Integration: TravisCI
