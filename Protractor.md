@@ -1,3 +1,7 @@
+#### Reasons to use Protractor
+
+- One of the main reasons to use a tool like Protractor is so that you can test your application in multiple browsers.
+
 #### Prerequisites to getting Protractor to work locally:
 
 Protractor provides a wrapper around WebDriverJS, the JavaScript bindings for Selenium Webdriver, to run end to end tests against an AngularJS application running live in a browser.
