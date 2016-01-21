@@ -11,7 +11,7 @@ You will need Chrome and [Java JDK](http://www.oracle.com/technetwork/java/javas
 
 #### Interactive Mode
 
-A great way to play around with protractor is to use the interactive element explorer. Check out [elementor](https://github.com/andresdominguez/elementor).
+A great way to play around with Protractor is to use the interactive element explorer. Check out [elementor](https://github.com/andresdominguez/elementor).
 
 #### Using Protractor with Travis: work in progress
 
