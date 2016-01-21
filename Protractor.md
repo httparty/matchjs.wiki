@@ -32,3 +32,7 @@ $ travis env list
 
 - `bin/sc -u YOUR_USERNAME -k YOUR_ACCESS_KEY`
 - `protractor client/test/e2e/config/sauce.conf.js`
+
+#### Web Driver on your local machine
+
+- 
