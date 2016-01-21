@@ -25,5 +25,5 @@ A great way to play around with Protractor is to use the interactive element exp
 $ travis login
 $ travis encrypt SAUCE_USERNAME= --add
 $ travis encrypt SAUCE_ACCESS_KEY= --add
+$ travis env list
 ```
-
