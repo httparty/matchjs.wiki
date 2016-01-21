@@ -27,3 +27,8 @@ $ travis encrypt SAUCE_USERNAME= --add
 $ travis encrypt SAUCE_ACCESS_KEY= --add
 $ travis env list
 ```
+
+#### Sauce Connect on your local machine
+
+- `bin/sc -u YOUR_USERNAME -k YOUR_ACCESS_KEY`
+- `protractor client/test/e2e/config/sauce.conf.js`
