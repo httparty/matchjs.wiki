@@ -23,7 +23,7 @@ A great way to play around with Protractor is to use the interactive element exp
 
 ```
 $ travis login
-$ travis encrypt SAUCE_USERNAME=matchjs-team --add
-$ travis encrypt SAUCE_ACCESS_KEY=9b4987a6-b7cf-47ae-bafd-0be965491f88 --add
+$ travis encrypt SAUCE_USERNAME= --add
+$ travis encrypt SAUCE_ACCESS_KEY= --add
 ```
 
