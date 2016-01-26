@@ -4,3 +4,8 @@
 - Push to Heroku: commit all changes, then `git push heroku master`.
 - View logs: `heroku logs --tail`
 - Define a Procfile. This is in the root of your application and explicitly declares what command(s) should be executed to start the app.
+
+#### Debugging
+
+- Accessing prod server logs: `heroku login` `heroku logs --tail --app matchjs`
+- Accessing our Database: Connecting locally: `heroku login`,`heroku pg:psql --app matchjs`
