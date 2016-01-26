@@ -24,7 +24,8 @@ Checking which port you're on:
 #### Heroku
 
 - https://devcenter.heroku.com/articles/heroku-postgresql
-- Connecting locally: `heroku login`,`heroku pg:psql`
+- Debugging prod server logs: `heroku login` `heroku logs --tail --app matchjs`
+- Accessing our Database: Connecting locally: `heroku login`,`heroku pg:psql --app matchjs`
 
 #### Amazon RDS for Postgres
 
