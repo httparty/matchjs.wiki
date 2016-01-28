@@ -42,23 +42,23 @@
 
     **************************************************************/
 
-      // var source = Rx.Observable.create(function(observer) {
-      //   $scope.$watch(function(){ 
-      //     return vm.filters.entityType;
-      //   }, function(newVal){
-      //       observer.onNext(newVal);
-      //   });
-      // }).flatMapLatest(function(type) {
-      //     return Rx.Observable.fromPromise(connectModel.getUsersByLocation(type));
-      //   });
+      var source = Rx.Observable.create(function(observer) {
+        $scope.$watch(function(){ 
+          return vm.filters.entityType;
+        }, function(newVal){
+            observer.onNext(newVal);
+        });
+      }).flatMapLatest(function(type) {
+          return Rx.Observable.fromPromise(connectModel.getUsersByLocation(type));
+        });
 
-      // var listener = source.subscribe(function(result) {
-      //   console.log('go here');
-      //   vm.entities = result.data;
-      // });
+      var listener = source.subscribe(function(result) {
+        console.log('go here');
+        vm.entities = result.data;
+      });
 
-      // //remove Rx listener on route change
-      // $scope.$on('$destroy', function() {
-      //   listener.dispose();
-      // });
+      //remove Rx listener on route change
+      $scope.$on('$destroy', function() {
+        listener.dispose();
+      });
 ```
