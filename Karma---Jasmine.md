@@ -1,0 +1,1 @@
+- Getting started: https://www.airpair.com/angularjs/posts/unit-testing-angularjs-applications
