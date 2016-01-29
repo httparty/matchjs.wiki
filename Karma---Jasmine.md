@@ -1,4 +1,6 @@
-- Getting started: https://www.airpair.com/angularjs/posts/unit-testing-angularjs-applications
+- Getting started: 
+  - https://www.airpair.com/angularjs/posts/unit-testing-angularjs-applications
+  - https://egghead.io/lessons/angularjs-unit-testing-hello-world
 
 ###Testing Pattern:
 
