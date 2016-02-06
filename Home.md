@@ -2,7 +2,7 @@
 
 - [Getting Started](https://github.com/httparty/matchjs/wiki/Getting-Started)
   - Environment Variables
-  - Using Postgres
+  - [Using PostgreSQL](https://github.com/httparty/matchjs/wiki/PostgreSQL)
 - Testing
 - Tech Stack
 - Project Post Mortem
