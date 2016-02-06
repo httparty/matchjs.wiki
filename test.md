@@ -15,7 +15,7 @@ Installation
 
 `npm install`
 
-For an in depth getting started guide, please refer to our Documentation on [Getting Started](https://github.com/httparty/matchjs/wiki)
+For in depth instruction, please refer to our [Getting Started Guide](https://github.com/httparty/matchjs/wiki).
 
 Testing
 ========
