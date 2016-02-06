@@ -37,12 +37,9 @@ Architecture
 
 Tech Stack
 =======
-- Angular/Bootstrap - Front End
-- Node/Express - Back End
-- Postgres/SQL - Database
-- Gulp - Build
-- Heroku/Travis CI - Deployment
-- Mocha/Chai - Testing
+
+![](http://i.imgur.com/eIQWMZf.png)
+
 
 Contributing
 =============
