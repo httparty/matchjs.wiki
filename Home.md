@@ -8,6 +8,11 @@
 
 ### Contributing
 
+- [Git workflow](https://github.com/httparty/matchjs/wiki/Git-Workflow)
+- [Commit Message Style](https://github.com/httparty/matchjs/wiki/Commit-Message-Style)
+- [Git tips](https://github.com/httparty/matchjs/wiki/Git-tips)
+- [Code review](https://github.com/httparty/matchjs/wiki/Code-Review)
+
 - Testing
 - Tech Stack
 - Project Post Mortem
