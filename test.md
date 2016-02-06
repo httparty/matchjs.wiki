@@ -13,15 +13,23 @@ MatchJS is an app designed to connect current and aspiring software engineers se
 Installation
 =============
 
-`npm install`
+```
+$ git clone https://github.com/httparty/matchjs.git
+$ cd matchjs
+$ npm install
+$ npm start
+```
 
-For in depth instruction, please refer to our [Getting Started Guide](https://github.com/httparty/matchjs/wiki).
+For an in depth guide, please refer to our [Getting Started](https://github.com/httparty/matchjs/wiki) page.
 
 Testing
 ========
 
-`gulp test`
+- Server side unit tests: `gulp test`
+- Client side unit tests: `gulp karma`
+- Client side end to end tests: `gulp e2e`
 
+For an in depth guide, please refer to our [Testing](https://github.com/httparty/matchjs/wiki) page.
 
 Architecture
 ========
