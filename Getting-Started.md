@@ -2,8 +2,12 @@
 
 #### Prerequisites 
 
-- Node
-- Postgres 
+- Node/NPM
+- Postgres
+- Nodemon
 
 #### Installation
+
+
+#### Environment Variables
 
