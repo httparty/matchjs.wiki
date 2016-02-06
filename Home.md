@@ -15,6 +15,7 @@
 
 ### Testing
 
+- [Karma and Jasmine](https://github.com/httparty/matchjs/wiki/Karma--and-Jasmine)
 - [Protractor](https://github.com/httparty/matchjs/wiki/Protractor)
 
 
