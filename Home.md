@@ -1,4 +1,9 @@
-### Introduction to MatchJS
+### Table of Contents
+
+- Getting Started
+- Testing
+- Tech Stack
+- Project Post Mortem
 
 ### Overview of Tech Stack
 
