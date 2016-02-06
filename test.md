@@ -49,6 +49,11 @@ Contributing
 
 Thank you for taking interest in contributing! Please read our [CONTRIBUTING.md](https://github.com/httparty/matchjs/blob/master/CONTRIBUTING.md) and check out our current [issues](https://github.com/httparty/matchjs/issues).
 
+Documentation
+=============
+
+Please see the project [wiki](https://github.com/httparty/matchjs/wiki).
+
 Authors
 =======
 
