@@ -15,15 +15,13 @@ Installation
 
 `npm install`
 
+For an in depth getting started guide, please refer to our Documentation on [Getting Started](https://github.com/httparty/matchjs/wiki)
+
 Testing
 ========
 
 `gulp test`
 
-Documentation
-============
-
-[Check out our wiki](https://github.com/httparty/matchjs/wiki)
 
 Architecture
 ========
