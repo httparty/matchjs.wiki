@@ -10,11 +10,10 @@
 
 - [Git workflow](https://github.com/httparty/matchjs/wiki/Git-Workflow)
 - [Commit Message Style](https://github.com/httparty/matchjs/wiki/Commit-Message-Style)
-- [Git tips](https://github.com/httparty/matchjs/wiki/Git-tips)
 - [Code review](https://github.com/httparty/matchjs/wiki/Code-Review)
+- [Git tips](https://github.com/httparty/matchjs/wiki/Git-tips)
 
-- Testing
-- Tech Stack
-- Project Post Mortem
+### Testing
+
 
 
