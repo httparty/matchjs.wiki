@@ -42,7 +42,7 @@ Tech Stack
 Contributing
 =============
 
-Please check out our current [issues](https://github.com/httparty/matchjs/issues) and read our [contributing](https://github.com/httparty/matchjs/blob/master/CONTRIBUTING.md) guide.
+Thank you for taking interest in contributing! Please read our [CONTRIBUTING.md](https://github.com/httparty/matchjs/blob/master/CONTRIBUTING.md) and check out our current [issues](https://github.com/httparty/matchjs/issues).
 
 Authors
 =======
