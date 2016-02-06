@@ -33,7 +33,6 @@ For an in depth guide, please refer to our [Testing](https://github.com/httparty
 Architecture
 ========
 
-###### Coming Soon
 
 Tech Stack
 =======
