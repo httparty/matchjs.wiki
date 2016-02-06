@@ -42,7 +42,7 @@ Testing
 Contributing
 =============
 
-Please check out our current [issues](https://github.com/httparty/matchjs/issues) and read our [CONTRIBUTE.md](https://github.com/httparty/matchjs/blob/master/CONTRIBUTING.md) guide for instructions on how to contribute.
+Please check out our current [issues](https://github.com/httparty/matchjs/issues) and read our [contributing](https://github.com/httparty/matchjs/blob/master/CONTRIBUTING.md) guide.
 
 Authors
 =======
