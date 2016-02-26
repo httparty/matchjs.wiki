@@ -21,6 +21,7 @@ A list of good and bad decisions made in the making of MatchJS.
 
 - We created a detailed Git workflow and adhered to the rebase model. This helped us do the following:
   - Keep our commit history decluttered. Normally when you want to push your changes and you have to pull in prior changes before pushing yours, you need to merge those changes into your branch. Without using rebase, these merge commits convey no useful information to others and clutter the project history. We sought to avoid that when possible.
+  - We **did** use merge when merging development into master. This helped us record when our development went into master (aka when we were set to release a new set of changes). This was a useful case of merge.
 
   
 
