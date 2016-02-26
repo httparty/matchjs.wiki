@@ -19,6 +19,9 @@ A list of good and bad decisions made in the making of MatchJS.
   - Use a capture variable for this when using the controllerAs syntax. Choose a consistent variable name such as vm, which stands for ViewModel.
   - Defer logic in a controller by delegating to services and factories.
 
+- We created a detailed Git workflow and adhered to the rebase model. This helped us do the following:
+  - Keep our commit history decluttered. Normally when you want to push your changes and you have to pull in prior changes before pushing yours, you need to merge those changes into your branch. Without using rebase, these merge commits convey no useful information to others and clutter the project history. We sought to avoid that when possible.
+
   
 
 ### The Bad
