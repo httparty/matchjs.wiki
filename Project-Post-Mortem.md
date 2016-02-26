@@ -25,12 +25,9 @@ A list of good and bad decisions made in the making of MatchJS.
 
 - **Single Page App/Thin Service Architecture**. We used Angular.JS, a full client side framework that allows us to maintain controller and model state in the browser. Therefore we could generate new pages without needing to wait for a page reload by the service. Because of this, a lot of our rendering logic lives in the client and allows our server to behave more like a data API or web service. This is in contrast with thick service architecture, where any user action results in requests made to the server and HTML templates/etc are loaded as a response.
 
-
-
-
-
-
 ### The Bad
+
+- We used two different CSS frameworks interchangeably (Bootstrap and Semantic UI). Mixing the two is not best practice. We also did not have consistent naming of CSS identifiers/classes.
 
 
 
