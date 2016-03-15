@@ -29,5 +29,5 @@ A list of good and bad decisions made in the making of MatchJS.
 
 - We used two different CSS frameworks interchangeably (Bootstrap and Semantic UI). Mixing the two is not best practice. We also did not have consistent naming of CSS identifiers/classes.
 
-
+- We used Firebase on the Client. This works fine, but since all requests are coming over HTTP, when you're accessing the chat client we're constantly pinging the Firebase server. When someone sends a message, the other person will see it immediately if their chat is on, since it also is constantly pinging the Firebase server. However, I think it would be better if we used Socket.io and called Firebase API server side. That way Socket.io could send events, which would be able to better handle things like keeping track of unread messages. 
 
